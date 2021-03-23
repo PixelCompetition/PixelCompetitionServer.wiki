@@ -1,0 +1,3 @@
+Zu Vorbereitung einer Competition müsst Ihr einen Server aufsetzen. Der Server führt dann nach einem Fahrplan, den Ihr in seiner Konfigurationsdatei hinterlegt die verschiedenen Competitions aus. Für einige Competitions werden die zu lösenden Aufgaben nicht zur Laufzeit vom Server erstellt, sondern aus Text-Dateien ausgelesen.
+
+Details dazu findet Ihr hier: [scr/python/preparation](https://github.com/PixelCompetition/PixelCompetitionServer/blob/main/src/python/preparation/ReadMe.md)
