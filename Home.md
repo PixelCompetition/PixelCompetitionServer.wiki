@@ -8,5 +8,5 @@ We will collect all the info you need to run a PixelCompetition in this wiki.
 One day all information will then be available in German and English.
 
 * [Preparing](prepare) an event
-* Build and [install](install) the server
+* [Build](build) and [install](install) the server
 * [Configure](config) the server
