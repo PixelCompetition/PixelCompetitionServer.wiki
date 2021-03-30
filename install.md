@@ -1,4 +1,11 @@
-```
+## Installation
+To use the PixelCompetitionServer clone the repository and install the required dotnet dependencies.
+
+After that, you are able to [build](build) the application.
+
+### Commands to run
+
+```bash
 apt update
 apt install -y apt-transport-https fail2ban git ffmpeg nftables
 wget https://packages.microsoft.com/config/debian/10/packages-microsoft-prod.deb -O packages-microsoft-prod.deb
@@ -10,6 +17,8 @@ git clone https://github.com/PixelCompetition/PixelCompetitionServer.git /opt/Pi
 useradd pixel
 chown -R pixel:pixel /opt/PixelCompetitionServer
 ```
+
+### Create these files
 
 /etc/systemd/system/pixelcompetition.service 
 ```
