@@ -1,7 +1,7 @@
-## Installation
+## How to install
 To use the PixelCompetitionServer clone the repository and install the required dotnet dependencies.
 
-After that, you are able to [build](build) the application.
+After that, you are able to [build](../build) the application.
 
 ### Commands to run
 
