@@ -1,7 +1,7 @@
 ## How to build
-If the [installation](../install) is done, you should be able to build the PixelCompetitionServer application.
+If the [installation](install) is done, you should be able to build the PixelCompetitionServer application.
 
-After that, there are some ways to [run](../run) it.
+After that, there are some ways to [run](run) it.
 
 ### Commands to run
 ```
@@ -16,4 +16,4 @@ rm -r /opt/PixelCompetitionServer/src/dotnet/PixelCompetitionServer/PixelCompeti
 sudo -u pixel dotnet publish -c Release -r linux-x64 --no-self-contained
 ```
 
-Try to [run](../run) the server :)
+Try to [run](run) the server :)
